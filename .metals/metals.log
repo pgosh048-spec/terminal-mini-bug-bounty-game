@@ -1,0 +1,367 @@
+2026.06.10 13:12:06 INFO  Started: Metals version 1.6.7 in folders 'E:\terminal game' for client Visual Studio Code 1.123.0.
+2026.06.10 13:12:06 INFO  Memory monitor started
+2026.06.10 13:12:08 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.10 13:12:09 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:09 WARN  no build tool detected in workspace 'E:\terminal game'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.10 13:12:09 WARN  Build server is not auto-connectable.
+2026.06.10 13:12:09 WARN  no build target for: E:\terminal game\Main.java
+2026.06.10 13:12:09 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:09 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
+2026.06.10 13:12:17 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:17 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:18 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:18 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
+2026.06.10 13:12:17 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:18 WARN  no build target for: E:\terminal game\Main.java
+2026.06.10 13:12:19 INFO  Created report: Optional[file:///E:/terminal%20game/Main.java]
+2026.06.10 13:12:19 INFO  QDox parse error in file:///E:/terminal%20game/Main.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-12-19-252.md")
+2026.06.10 13:12:19 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:19 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
+2026.06.10 13:12:19 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:19 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:20 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
+2026.06.10 13:12:20 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:21 WARN  no build target for: E:\terminal game\Main.java
+2026.06.10 13:12:21 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:34 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:34 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:34 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+Jun 10, 2026 1:12:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+Jun 10, 2026 1:12:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+2026.06.10 13:12:34 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+Jun 10, 2026 1:12:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.06.10 13:12:35 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:37 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:37 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:39 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:39 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 13:12:50 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:12:50 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:50 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:12:50 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:50 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:50 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:52 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:52 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:12:53 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:53 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:12:53 INFO  Created report: Optional[file:///E:/terminal%20game/User.java]
+2026.06.10 13:12:53 INFO  QDox parse error in file:///E:/terminal%20game/User.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-12-53-317.md")
+2026.06.10 13:12:52 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:12:54 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:54 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:55 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:56 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:12:56 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:12:57 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:12:57 INFO  QDox parse error in file:///E:/terminal%20game/User.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-12-53-317.md")
+2026.06.10 13:12:59 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:11 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:11 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:11 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:12 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:13:12 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:12 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:13:13 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:13 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:14 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:14 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:14 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:16 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:17 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:17 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:13:17 INFO  QDox parse error in file:///E:/terminal%20game/User.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-12-53-317.md")
+2026.06.10 13:13:17 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:17 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:13:33 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:33 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:34 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:34 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 13:13:34 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 13:13:34 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 13:14:14 WARN  no build target for: E:\terminal game\Qustion.java
+2026.06.10 13:14:14 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Qustion.java. Output:
+
+2026.06.10 13:14:14 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:15 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:15 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:15 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:15 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:16 WARN  no build target for: E:\terminal game\Qustion.java
+2026.06.10 13:14:15 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:16 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Qustion.java. Output:
+
+2026.06.10 13:14:17 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:18 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:19 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:19 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Qustion.java. Output:
+
+2026.06.10 13:14:19 WARN  no build target for: E:\terminal game\Qustion.java
+2026.06.10 13:14:19 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:19 INFO  Created report: Optional[file:///E:/terminal%20game/Qustion.java]
+2026.06.10 13:14:19 INFO  QDox parse error in file:///E:/terminal%20game/Qustion.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-14-19-894.md")
+2026.06.10 13:14:31 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:31 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:31 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:31 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Qustion.java. Output:
+
+2026.06.10 13:14:31 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:32 WARN  no build target for: E:\terminal game\Qustion.java
+2026.06.10 13:14:32 INFO  no build target found for E:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:33 WARN  no build target for: E:\terminal game\Question.java
+2026.06.10 13:14:33 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:33 INFO  no build target found for e:\terminal game\Qustion.java. Using fallback presentation compiler.
+2026.06.10 13:14:32 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Question.java. Output:
+
+2026.06.10 13:14:33 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:33 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:33 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:33 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:34 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:34 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:14:36 INFO  no build target found for E:\terminal game\Question.java. Using fallback presentation compiler.
+2026.06.10 13:15:20 WARN  no build target for: E:\terminal game\QuestionBank.java
+2026.06.10 13:15:20 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/QuestionBank.java. Output:
+
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:21 WARN  no build target for: E:\terminal game\QuestionBank.java
+2026.06.10 13:15:20 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:21 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/QuestionBank.java. Output:
+
+2026.06.10 13:15:25 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:25 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:26 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:26 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:26 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/QuestionBank.java. Output:
+
+2026.06.10 13:15:26 WARN  no build target for: E:\terminal game\QuestionBank.java
+2026.06.10 13:15:27 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:27 INFO  Created report: Optional[file:///E:/terminal%20game/QuestionBank.java]
+2026.06.10 13:15:27 INFO  QDox parse error in file:///E:/terminal%20game/QuestionBank.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-15-27-122.md")
+2026.06.10 13:15:40 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:40 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:40 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/QuestionBank.java. Output:
+
+2026.06.10 13:15:40 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:41 WARN  no build target for: E:\terminal game\QuestionBank.java
+2026.06.10 13:15:41 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 13:15:44 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:30:58 INFO  Started: Metals version 1.6.7 in folders 'E:\terminal game' for client Visual Studio Code 1.123.0.
+2026.06.10 21:30:58 INFO  Memory monitor started
+2026.06.10 21:31:05 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.10 21:31:08 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:09 WARN  no build tool detected in workspace 'E:\terminal game'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.10 21:31:09 WARN  Build server is not auto-connectable.
+2026.06.10 21:31:09 WARN  no build target for: E:\terminal game\QuestionBank.java
+2026.06.10 21:31:12 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/QuestionBank.java. Output:
+
+2026.06.10 21:31:12 INFO  time: code lens generation in 2.98s
+2026.06.10 21:31:15 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:17 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:27 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:29 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:31 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:31 INFO  no build target found for E:\terminal game\QuestionBank.java. Using fallback presentation compiler.
+2026.06.10 21:31:56 WARN  no build target for: E:\terminal game\LoginFrame.java
+2026.06.10 21:31:56 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/LoginFrame.java. Output:
+
+2026.06.10 21:31:56 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:57 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:57 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:57 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:57 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:58 WARN  no build target for: E:\terminal game\LoginFrame.java
+2026.06.10 21:31:58 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:58 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/LoginFrame.java. Output:
+
+2026.06.10 21:31:59 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:59 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:31:59 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:00 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:01 WARN  no build target for: E:\terminal game\LoginFrame.java
+2026.06.10 21:32:01 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:00 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/LoginFrame.java. Output:
+
+2026.06.10 21:32:01 INFO  Created report: Optional[file:///E:/terminal%20game/LoginFrame.java]
+2026.06.10 21:32:01 INFO  QDox parse error in file:///E:/terminal%20game/LoginFrame.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_21-32-01-159.md")
+2026.06.10 21:32:09 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:11 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:11 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:12 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:11 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:12 WARN  no build target for: E:\terminal game\LoginFrame.java
+2026.06.10 21:32:12 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:13 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/LoginFrame.java. Output:
+
+2026.06.10 21:32:14 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:14 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:15 INFO  no build target found for E:\terminal game\LoginFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:42 WARN  no build target for: E:\terminal game\RegisterFrame.java
+2026.06.10 21:32:42 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:42 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/RegisterFrame.java. Output:
+
+2026.06.10 21:32:43 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:43 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:43 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:43 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:44 WARN  no build target for: E:\terminal game\RegisterFrame.java
+2026.06.10 21:32:44 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:44 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/RegisterFrame.java. Output:
+
+2026.06.10 21:32:46 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:46 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:46 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:47 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/RegisterFrame.java. Output:
+
+2026.06.10 21:32:47 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:48 WARN  no build target for: E:\terminal game\RegisterFrame.java
+2026.06.10 21:32:48 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:47 INFO  Created report: Optional[file:///E:/terminal%20game/RegisterFrame.java]
+2026.06.10 21:32:47 INFO  QDox parse error in file:///E:/terminal%20game/RegisterFrame.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_21-32-48-158.md")
+2026.06.10 21:32:54 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:56 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:56 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:56 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/RegisterFrame.java. Output:
+
+2026.06.10 21:32:56 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:57 WARN  no build target for: E:\terminal game\RegisterFrame.java
+2026.06.10 21:32:57 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:57 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:59 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:32:59 INFO  no build target found for E:\terminal game\RegisterFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:20 WARN  no build target for: E:\terminal game\ScoreFrame.java
+2026.06.10 21:33:20 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/ScoreFrame.java. Output:
+
+2026.06.10 21:33:20 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:20 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:20 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:20 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:20 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:21 WARN  no build target for: E:\terminal game\ScoreFrame.java
+2026.06.10 21:33:21 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:21 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/ScoreFrame.java. Output:
+
+2026.06.10 21:33:22 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:22 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:22 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:23 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/ScoreFrame.java. Output:
+
+2026.06.10 21:33:23 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:24 WARN  no build target for: E:\terminal game\ScoreFrame.java
+2026.06.10 21:33:24 INFO  Created report: Optional[file:///E:/terminal%20game/ScoreFrame.java]
+2026.06.10 21:33:24 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:24 INFO  QDox parse error in file:///E:/terminal%20game/ScoreFrame.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_21-33-24-275.md")
+2026.06.10 21:33:30 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:32 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:32 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:32 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/ScoreFrame.java. Output:
+
+2026.06.10 21:33:32 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:33:33 WARN  no build target for: E:\terminal game\ScoreFrame.java
+2026.06.10 21:33:32 INFO  no build target found for E:\terminal game\ScoreFrame.java. Using fallback presentation compiler.
+2026.06.10 21:34:05 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 21:34:05 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:05 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 21:34:05 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:05 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:05 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:05 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:55 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:34:55 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:09 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:12 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:15 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:15 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:15 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:16 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 21:35:16 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:17 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 21:35:16 INFO  QDox parse error in file:///E:/terminal%20game/User.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_13-12-53-317.md")
+2026.06.10 21:35:16 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:27 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:27 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:27 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/User.java. Output:
+
+2026.06.10 21:35:27 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:28 WARN  no build target for: E:\terminal game\User.java
+2026.06.10 21:35:28 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:29 INFO  no build target found for E:\terminal game\User.java. Using fallback presentation compiler.
+2026.06.10 21:35:48 WARN  no build target for: E:\terminal game\GameFrame.java
+2026.06.10 21:35:48 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/GameFrame.java. Output:
+
+2026.06.10 21:35:48 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:49 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:49 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:49 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:49 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:50 WARN  no build target for: E:\terminal game\GameFrame.java
+2026.06.10 21:35:50 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:50 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/GameFrame.java. Output:
+
+2026.06.10 21:35:52 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:52 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:52 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:53 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:53 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/GameFrame.java. Output:
+
+2026.06.10 21:35:54 WARN  no build target for: E:\terminal game\GameFrame.java
+2026.06.10 21:35:54 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:35:54 INFO  Created report: Optional[file:///E:/terminal%20game/GameFrame.java]
+2026.06.10 21:35:54 INFO  QDox parse error in file:///E:/terminal%20game/GameFrame.java (full report at: "E:\terminal game\.metals\.reports\metals-full\2026-06-10\r_qdox-error_21-35-54-056.md")
+2026.06.10 21:35:59 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:01 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:01 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:01 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/GameFrame.java. Output:
+
+2026.06.10 21:36:01 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:01 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:02 WARN  no build target for: E:\terminal game\GameFrame.java
+2026.06.10 21:36:02 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:02 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:05 INFO  no build target found for E:\terminal game\GameFrame.java. Using fallback presentation compiler.
+2026.06.10 21:36:13 WARN  no build target for: E:\terminal game\Main.java
+2026.06.10 21:36:13 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:36:13 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:36:14 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
+2026.06.10 21:36:13 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:36:13 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:36:14 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:36:15 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+Jun 10, 2026 9:36:20 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.10 21:36:20 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:40:18 INFO  Shutting down server
+2026.06.10 21:40:18 INFO  Memory monitor stopped
+2026.06.10 21:40:18 INFO  shutting down Metals
+2026.06.10 21:40:18 INFO  Exiting server
+2026.06.10 21:41:34 INFO  Started: Metals version 1.6.7 in folders 'E:\terminal game' for client Visual Studio Code 1.123.2.
+2026.06.10 21:41:34 INFO  Memory monitor started
+2026.06.10 21:41:36 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.10 21:41:36 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:41:37 WARN  no build tool detected in workspace 'E:\terminal game'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.06.10 21:41:37 WARN  Build server is not auto-connectable.
+2026.06.10 21:41:37 WARN  no build target for: E:\terminal game\Main.java
+2026.06.10 21:41:37 INFO  no build target found for E:\terminal game\Main.java. Using fallback presentation compiler.
+2026.06.10 21:41:37 WARN  Running javac-semanticdb failed for file:///E:/terminal%20game/Main.java. Output:
+
